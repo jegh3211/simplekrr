@@ -1,0 +1,16 @@
+Package: simplekrr
+Title: Simple Kernel Ridge Regression with Gaussian Kernel
+Version: 0.1.0
+Authors@R: 
+    person("Jueun", "Wi", email = "20240749@sungshin.ac.kr", role = c("aut", "cre"))
+Description: Fits kernel ridge regression (KRR) with a Gaussian kernel
+    k(x, x') = exp(-rho * ||x - x'||^2). The coefficient vector is obtained
+    as alpha = (K + lambda * I)^{-1} y, and predictions for new data are
+    computed through an S3 method for predict(). Written for the Advanced
+    Statistical Analysis course (Assignment 2).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    stats
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
